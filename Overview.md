@@ -1,0 +1,3 @@
+This project was approached via the help of the Matlab Raspberry Pi Support Package to facilitate real time data processing on a standalone program. A simulink program is created in MATLAB and processed with the Matlab coder for deployment to the Raspberry Pi. The Block Diagram for the system can be seen below. As the user begins to fall below 0.6 seconds per step, a proportional lag pitch shift is applied to the output audio signal. This pitch shifting occurs by delaying the input and adding the delay to the original file, effectively slowing the frequency through destructive interference.
+
+![Block](https://github.com/demusjc/ECE387Final/blob/master/Block%20Diagram.png)
