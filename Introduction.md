@@ -1,0 +1,3 @@
+Incentivizing workout habits is crucial to maintaining a solid workout regiment. For example, when running, many often listen to music to get their mind off of the mundane habit of just running around a track. To incentivize a consistent pace, this project was created to pitch shift a tone or music in order to provide real time feedback to the user.
+
+An accelerometer is responsible for montoring the step speed of the user. A Raspberry Pi Model 3 B monitors this module via I2C protocol to determine if a step has taken place. If the user falls behind in the recommmended pace (slower than approximately 0.6 seconds per pace), then the music output is pitch shifted to "slow down", effectively providing the feedback to the user that their pace is insufficiently slow.
